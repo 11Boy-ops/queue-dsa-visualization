@@ -32,23 +32,6 @@ queue-visualization/
 
 ---
 
-## 🧰 Prasyarat & Instalasi
-
-**Python** 3.8 atau lebih baru diperlukan.
-
-```bash
-# Clone repositori
-git clone https://github.com/username/queue-visualization.git
-cd queue-visualization
-
-# Install dependensi
-pip install matplotlib numpy
-```
-
-> Tidak ada dependensi eksternal lain — semua implementasi Queue ditulis murni dengan Python standar (`collections.deque` digunakan sebagai backend internal).
-
----
-
 ## 🚀 Cara Menjalankan
 
 Setiap file dapat dijalankan secara independen:
